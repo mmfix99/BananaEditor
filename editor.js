@@ -2,7 +2,7 @@ const inspector = document.getElementById("inspector")
 
 function show_inspector() {
     const template = {
-        name: ["input", "name"]
+        name: ["input", "Name"]
     }
     for (let key in template) {
         const data = template[key]
@@ -15,11 +15,11 @@ function show_inspector() {
         name.innerText = data[1]
         hbox.className = "hbox"
 
-        // property.pla = "ola"
-        property.value = "ola"
-        property.type = "number"
         if (data[0] == "input") {
-
+            property.placeholder = data[1]
+            property.value = "ola"
+            property.type = "number"
+            property.className = "input"
         }
 
         hbox.appendChild(name)

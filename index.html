@@ -4,21 +4,28 @@
 </head>
 
 <body>
-    <div id="title_container">
-        <img src="banana.png" width="40" height="40">
-        <h1 class="title">BananaEditor</h1>
+    <div class="hbox">
+        <img src="icon.png" alt="icon" height="50">
+        <h1 class="text">BananaEditor</h1>
     </div>
-    <div id="projects">
-        <div>
-            <button class="button" onclick="create_project()">Cretae project</button>
-            <button class="button" onclick="delete_project()">Delete project</button>
+    <div class="hbox">
+    </div>
+    <div id="panels">
+        <div class="panel" id="panel">
+            <div id="projects"></div>
+        </div>
+        <div class="panel" id="panel">
+            <button class="button" id="add_object" onclick="create_project()">Add object</button>
+            <button class="button" id="remove_object" onclick="delete_project()">Remove object</button>
+            <div id="create_project_ui">
+                <input class="input" placeholder="Name" id="name">
+                <input class="input" placeholder="Version" id="version">
+                <button class="button" onclick="create()">Create</button>
+                <!-- <button class="button" onclick="delete_project()">Delete</button> -->
+            </div>
+            <!-- <button id="add_object">Add object</button> -->
         </div>
     </div>
-    <div id = "create_project">
-        <input placeholder="name" id="name">
-        <input placeholder="version" id="version">
-        <button id="create" onclick="create()">Cretae</button>
-        <button id="cancel" onclick="cancel()">Cancel</button>
-    </div>
-    <script src="menu.js"></script>
+        
+    <script src="index.js"></script>
 </body>
